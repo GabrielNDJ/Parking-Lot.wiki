@@ -1,0 +1,1 @@
+En el dia de la Fecha nos reunimos de manera asincronica,para ultimar los detalles del Sprint 1.
